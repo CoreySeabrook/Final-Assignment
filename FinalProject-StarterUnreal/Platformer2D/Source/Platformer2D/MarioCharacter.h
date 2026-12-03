@@ -93,6 +93,7 @@ public:
 
 	void ApplyBounce();
 
+	UFUNCTION(BlueprintCallable)
 	void HandleDamage(bool forceDead = false);
 
 protected:
