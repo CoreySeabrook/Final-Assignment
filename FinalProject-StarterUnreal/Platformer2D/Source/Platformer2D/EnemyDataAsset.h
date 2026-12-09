@@ -38,4 +38,11 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Goomba")
 	float GoombaSquishedDuration = 0.6f;
+
+	//Drybones constants
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesSpeed = 100.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesSquishedDuration = 0.6f;
 };
