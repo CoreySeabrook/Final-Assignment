@@ -44,5 +44,9 @@ public:
 	float DryBonesSpeed = 100.0f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
-	float DryBonesSquishedDuration = 0.6f;
+	float DryBonesSquishedDuration = 5.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+
+	float DryBonesGettingUpDuration = 1.0f;
 };
