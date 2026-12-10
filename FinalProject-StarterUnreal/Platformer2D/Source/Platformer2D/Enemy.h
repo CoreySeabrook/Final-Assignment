@@ -47,5 +47,6 @@ public:
 	virtual void Tick(float DeltaTime) override;
 
 protected:
+	UPROPERTY(BlueprintReadWrite, meta = (AllowPrivateAccess = true))
 	EEnemyType Type;
 };

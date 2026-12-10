@@ -91,6 +91,7 @@ public:
 	void ApplyStateChange(EMarioState newState);
 	void ApplyTransformChange(EMarioForm newForm, bool noAnimation = false);
 
+	UFUNCTION(BlueprintCallable)
 	void ApplyBounce();
 
 	UFUNCTION(BlueprintCallable)
