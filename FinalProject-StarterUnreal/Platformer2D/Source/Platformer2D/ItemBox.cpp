@@ -7,6 +7,7 @@
 #include "MarioState.h"
 #include "MarioController.h"
 #include "MushroomPickup.h"
+#include "OneUpPickup.h"
 #include "PickupDataAsset.h"
 #include "PaperFlipbook.h"
 #include "PaperFlipbookComponent.h"
@@ -21,6 +22,7 @@ AItemBox::AItemBox() :
 	ActiveFlipbook(nullptr),
 	InactiveFlipbook(nullptr),
 	MushroomPickupTemplate(nullptr),
+	OneUpPickupTemplate(nullptr),
 	Start(),
 	Target(),
 	Original(),
@@ -195,6 +197,11 @@ void AItemBox::SpawnPickup()
 	{
 		AMushroomPickup* mushroomPickup = GetWorld()->SpawnActor<AMushroomPickup>(MushroomPickupTemplate, location, FRotator());
 		mushroomPickup->Spawn();
+	}
+	else if (Contents == EItemBoxContents::OneUp)
+	{
+		AOneUpPickup* oneUp = GetWorld()->SpawnActor<AOneUpPickup>(OneUpPickupTemplate, location, FRotator());
+		oneUp->Spawn();
 	}
 }
 

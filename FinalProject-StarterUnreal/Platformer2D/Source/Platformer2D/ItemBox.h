@@ -24,7 +24,8 @@ enum class EItemBoxContents : uint8
 	Mushroom	UMETA(DisplayName = "Mushroom"),
 	Coin1		UMETA(DisplayName = "Coin1"),
 	Coin5		UMETA(DisplayName = "Coin5"),
-	Coin10		UMETA(DisplayName = "Coin10")
+	Coin10		UMETA(DisplayName = "Coin10"),
+	OneUp       UMETA(DisplayName = "OneUp")
 };
 
 
@@ -60,6 +61,9 @@ public:
 
 	UPROPERTY(EditAnyWhere, Category = "Templates")
 	TSubclassOf<class AItemBoxCoin> ItemBoxCoinTemplate;
+
+	UPROPERTY(EditAnyWhere, Category = "Templates")
+	TSubclassOf<class AOneUpPickup> OneUpPickupTemplate;
 
 protected:
 	// Called when the game starts or when spawned

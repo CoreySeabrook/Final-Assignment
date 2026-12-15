@@ -485,6 +485,13 @@ void AMarioCharacter::OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AAct
 				ApplyTransformChange(EMarioForm::Super);
 			}
 		}
+		else if (OtherActor->ActorHasTag("1UpPickup"))
+		{
+			if (PlayerState != nullptr)
+			{
+				PlayerState->Lives++;
+			}
+		}
 		else if (OtherActor->ActorHasTag("CoinPickup"))
 		{
 			if (PlayerState != nullptr)

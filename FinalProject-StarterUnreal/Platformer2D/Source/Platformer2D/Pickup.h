@@ -12,7 +12,8 @@ enum class EPickupType : uint8
 {
 	Unknown		UMETA(DisplayName = "Unknown"),
 	Mushroom	UMETA(DisplayName = "Mushroom"),
-	Coin		UMETA(DisplayName = "Coin")
+	Coin		UMETA(DisplayName = "Coin"),
+	OneUp		UMETA(DisplayName = "Coin")
 };
 
 UENUM(BlueprintType)
