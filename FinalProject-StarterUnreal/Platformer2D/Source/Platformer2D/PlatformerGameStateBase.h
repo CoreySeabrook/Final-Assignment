@@ -29,6 +29,9 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "State")
 	bool IsGameOver;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "State")
+	bool IsGameWon;
+
 protected:
 	virtual void BeginPlay() override;
 };

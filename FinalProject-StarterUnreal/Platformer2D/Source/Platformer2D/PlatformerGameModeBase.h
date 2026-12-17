@@ -49,6 +49,7 @@ protected:
 public:
 	virtual void Tick(float DeltaTime) override;
 
+	UFUNCTION(BlueprintCallable)
 	void SetState(EGameState state);
 
 	void MarioHasDied(bool spawnDeadMario);
@@ -69,6 +70,7 @@ protected:
 private:
 	FVector GetSpawnLocation();
 
+	UFUNCTION(BlueprintCallable)
 	void PauseActors();
 	void UnpauseActors();
 
