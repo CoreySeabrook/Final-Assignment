@@ -48,4 +48,20 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
 	float DryBonesGettingUpDuration = 1.0f;
+
+	// Thwomp settings
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompCrushSpeed = 800.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompAnimationDuration = 0.75f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompActiveDuration = 1.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompSittingDuration = 1.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompShakingDuration = 0.7f;
 };

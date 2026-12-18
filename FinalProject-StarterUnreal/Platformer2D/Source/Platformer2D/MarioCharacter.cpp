@@ -14,6 +14,7 @@
 #include "PaperFlipbookComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "Thwomp.h"
 
 
 AMarioCharacter::AMarioCharacter() :
@@ -471,6 +472,14 @@ void AMarioCharacter::OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AAct
 		{
 			APiranhaPlant* piranhaPlant = Cast<APiranhaPlant>(OtherActor);
 			if (piranhaPlant != nullptr && piranhaPlant->GetState() != EPiranhaPlantState::Hiding)
+			{
+				HandleDamage();
+			}
+		}
+		if (OtherActor->ActorHasTag("Thwomp"))
+		{
+			AThwomp* thwomp = Cast<AThwomp>(OtherActor);
+			if (thwomp != nullptr && thwomp->GetState() != EThwompState::Hiding)
 			{
 				HandleDamage();
 			}

@@ -13,7 +13,8 @@ enum class EEnemyType : uint8
 	Unknown			UMETA(DisplayName = "Unknown"),
 	PiranhaPlant	UMETA(DisplayName = "PiranhaPlant"),
 	Goomba			UMETA(DisplayName = "Goomba"),
-	DryBones        UMETA(DisplayName = "DryBones")
+	DryBones        UMETA(DisplayName = "DryBones"),
+	Thwomp          UMETA(DisplayName = "Thwomp")
 
 	// TODO: Add additional enemy types here
 };
